@@ -827,20 +827,5 @@
     "temporada": 1,
     "episodio": 12,
     "idioma": "es-LA"
-  },
-
-// ============================================================
-//   [#BAKUMAN]
-// ============================================================
-
-  {
-    "id": 1,
-    "tmdbId": 36041,
-    "titulo": "Bakuman - Episodio 7",
-    "url": "https://reproductordeteleplus.blogspot.com/?data=U2FsdGVkX189UL5M3RmDyGxwUhNfBOHOrlX2TVYa3atk%2BIwrI%2BK%2Fx1H02uP6jTjImLDY2FQ4k1JNHJxsKT2pxry9SPiwkWKo5mPmJ2%2Bup3qfeB2do7oYpK4HFp%2BVvYiNT7NKqcLKvdqLx1wQtUCkCczp3dq3RoS7GFp7t4GTjrAqb8JTKx4WebXrBkUKkTamCjtQ4IQ%2BA6y8liB3BC%2BPMA%3D%3D",
-    "tipo": "episodio",
-    "temporada": 1,
-    "episodio": 7,
-    "idioma": "es-LA"
   }
 ]
