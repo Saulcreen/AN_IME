@@ -1,9 +1,16 @@
 {
-  "revisado": "2026-12-05",
+  "revisado": "2026-12-06",
   "total": 96,
-  "ok": 96,
+  "ok": 95,
   "caidas": [],
-  "dudosas": [],
+  "dudosas": [
+    {
+      "titulo": "Cyberpunk: Edgerunners 2 - Episodio 5 (T2E5)",
+      "url": "https://cdn.savedly.net/3wrnwp7h",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    }
+  ],
   "duraciones": {
     "https://cdn.savedly.net/gc2883x6": 1527.026,
     "https://cdn.savedly.net/tk9smsmw": 1437.103,
