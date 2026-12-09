@@ -827,5 +827,260 @@
     "temporada": 1,
     "episodio": 12,
     "idioma": "es-LA"
+  },
+
+// ============================================================
+//   [#BAKUMAN]
+// ============================================================
+
+  {
+    "id": 1,
+    "tmdbId": 36041,
+    "titulo": "Bakuman - Episodio 1",
+    "url": "https://savedly.net/f/zyfp4nxy",
+    "tipo": "episodio",
+    "temporada": 1,
+    "episodio": 1,
+    "idioma": "ja"
+  },
+  {
+    "id": 2,
+    "tmdbId": 36041,
+    "titulo": "Bakuman - Episodio 2",
+    "url": "https://savedly.net/f/s9tedjz4",
+    "tipo": "episodio",
+    "temporada": 1,
+    "episodio": 2,
+    "idioma": "ja"
+  },
+  {
+    "id": 3,
+    "tmdbId": 36041,
+    "titulo": "Bakuman - Episodio 3",
+    "url": "https://savedly.net/f/tqgnmuga",
+    "tipo": "episodio",
+    "temporada": 1,
+    "episodio": 3,
+    "idioma": "ja"
+  },
+  {
+    "id": 4,
+    "tmdbId": 36041,
+    "titulo": "Bakuman - Episodio 4",
+    "url": "https://savedly.net/f/xr5sm753",
+    "tipo": "episodio",
+    "temporada": 1,
+    "episodio": 4,
+    "idioma": "ja"
+  },
+  {
+    "id": 5,
+    "tmdbId": 36041,
+    "titulo": "Bakuman - Episodio 5",
+    "url": "https://savedly.net/f/ddcjacks",
+    "tipo": "episodio",
+    "temporada": 1,
+    "episodio": 5,
+    "idioma": "ja"
+  },
+  {
+    "id": 6,
+    "tmdbId": 36041,
+    "titulo": "Bakuman - Episodio 6",
+    "url": "https://savedly.net/f/g9292688",
+    "tipo": "episodio",
+    "temporada": 1,
+    "episodio": 6,
+    "idioma": "ja"
+  },
+  {
+    "id": 7,
+    "tmdbId": 36041,
+    "titulo": "Bakuman - Episodio 7",
+    "url": "https://savedly.net/f/cnkgsaas",
+    "tipo": "episodio",
+    "temporada": 1,
+    "episodio": 7,
+    "idioma": "ja"
+  },
+  {
+    "id": 8,
+    "tmdbId": 36041,
+    "titulo": "Bakuman - Episodio 8",
+    "url": "https://savedly.net/f/vc6yp8sa",
+    "tipo": "episodio",
+    "temporada": 1,
+    "episodio": 8,
+    "idioma": "ja"
+  },
+  {
+    "id": 9,
+    "tmdbId": 36041,
+    "titulo": "Bakuman - Episodio 9",
+    "url": "https://savedly.net/f/nvh7rwn8",
+    "tipo": "episodio",
+    "temporada": 1,
+    "episodio": 9,
+    "idioma": "ja"
+  },
+  {
+    "id": 10,
+    "tmdbId": 36041,
+    "titulo": "Bakuman - Episodio 10",
+    "url": "https://savedly.net/f/mjet8v6s",
+    "tipo": "episodio",
+    "temporada": 1,
+    "episodio": 10,
+    "idioma": "ja"
+  },
+  {
+    "id": 11,
+    "tmdbId": 36041,
+    "titulo": "Bakuman - Episodio 11",
+    "url": "https://savedly.net/f/gfbxxmn4",
+    "tipo": "episodio",
+    "temporada": 1,
+    "episodio": 11,
+    "idioma": "ja"
+  },
+  {
+    "id": 12,
+    "tmdbId": 36041,
+    "titulo": "Bakuman - Episodio 12",
+    "url": "https://savedly.net/f/byyq88fc",
+    "tipo": "episodio",
+    "temporada": 1,
+    "episodio": 12,
+    "idioma": "ja"
+  },
+  {
+    "id": 13,
+    "tmdbId": 36041,
+    "titulo": "Bakuman - Episodio 13",
+    "url": "https://savedly.net/f/bscc94jd",
+    "tipo": "episodio",
+    "temporada": 1,
+    "episodio": 13,
+    "idioma": "ja"
+  },
+  {
+    "id": 14,
+    "tmdbId": 36041,
+    "titulo": "Bakuman - Episodio 14",
+    "url": "https://savedly.net/f/w6y4urrw",
+    "tipo": "episodio",
+    "temporada": 1,
+    "episodio": 14,
+    "idioma": "ja"
+  },
+  {
+    "id": 15,
+    "tmdbId": 36041,
+    "titulo": "Bakuman - Episodio 15",
+    "url": "https://savedly.net/f/zh887s47",
+    "tipo": "episodio",
+    "temporada": 1,
+    "episodio": 15,
+    "idioma": "ja"
+  },
+  {
+    "id": 16,
+    "tmdbId": 36041,
+    "titulo": "Bakuman - Episodio 16",
+    "url": "https://savedly.net/f/87aqybdf",
+    "tipo": "episodio",
+    "temporada": 1,
+    "episodio": 16,
+    "idioma": "ja"
+  },
+  {
+    "id": 17,
+    "tmdbId": 36041,
+    "titulo": "Bakuman - Episodio 17",
+    "url": "https://savedly.net/f/nx8gar8x",
+    "tipo": "episodio",
+    "temporada": 1,
+    "episodio": 17,
+    "idioma": "ja"
+  },
+  {
+    "id": 18,
+    "tmdbId": 36041,
+    "titulo": "Bakuman - Episodio 18",
+    "url": "https://savedly.net/f/fqnfu5ts",
+    "tipo": "episodio",
+    "temporada": 1,
+    "episodio": 18,
+    "idioma": "ja"
+  },
+  {
+    "id": 19,
+    "tmdbId": 36041,
+    "titulo": "Bakuman - Episodio 19",
+    "url": "https://savedly.net/f/f2j888cd",
+    "tipo": "episodio",
+    "temporada": 1,
+    "episodio": 19,
+    "idioma": "ja"
+  },
+  {
+    "id": 20,
+    "tmdbId": 36041,
+    "titulo": "Bakuman - Episodio 20",
+    "url": "https://savedly.net/f/wrsuy2m8",
+    "tipo": "episodio",
+    "temporada": 1,
+    "episodio": 20,
+    "idioma": "ja"
+  },
+  {
+    "id": 21,
+    "tmdbId": 36041,
+    "titulo": "Bakuman - Episodio 21",
+    "url": "https://savedly.net/f/hj8fnp2g",
+    "tipo": "episodio",
+    "temporada": 1,
+    "episodio": 21,
+    "idioma": "ja"
+  },
+  {
+    "id": 22,
+    "tmdbId": 36041,
+    "titulo": "Bakuman - Episodio 22",
+    "url": "https://savedly.net/f/869a44xj",
+    "tipo": "episodio",
+    "temporada": 1,
+    "episodio": 22,
+    "idioma": "ja"
+  },
+  {
+    "id": 23,
+    "tmdbId": 36041,
+    "titulo": "Bakuman - Episodio 23",
+    "url": "https://savedly.net/f/u33vqa92",
+    "tipo": "episodio",
+    "temporada": 1,
+    "episodio": 23,
+    "idioma": "ja"
+  },
+  {
+    "id": 24,
+    "tmdbId": 36041,
+    "titulo": "Bakuman - Episodio 24",
+    "url": "https://savedly.net/f/w422436t",
+    "tipo": "episodio",
+    "temporada": 1,
+    "episodio": 24,
+    "idioma": "ja"
+  },
+  {
+    "id": 25,
+    "tmdbId": 36041,
+    "titulo": "Bakuman - Episodio 25",
+    "url": "https://savedly.net/f/xtyksnwd",
+    "tipo": "episodio",
+    "temporada": 1,
+    "episodio": 25,
+    "idioma": "ja"
   }
 ]
